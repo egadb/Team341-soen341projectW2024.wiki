@@ -8,4 +8,5 @@ https://docs.google.com/spreadsheets/d/1wgwFprzH_c7YMcJk8IaM8-Y2ZpoHmey8CYVFxDjb
 **Sprint 2**
 ![image](https://github.com/egadb/Team341-soen341projectW2024/assets/134029911/1b4b6f5a-f6ee-49dd-933d-f74fbb5935a7)
 **Sprint 3**
-![image](https://github.com/egadb/Team341-soen341projectW2024/assets/134029911/a24bbb44-e073-4202-a364-9838e2a4b466)
+![image](https://github.com/egadb/Team341-soen341projectW2024/assets/134029911/173ca439-e080-48e8-b0eb-36f04bb964c1)
+
