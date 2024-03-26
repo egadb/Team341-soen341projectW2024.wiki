@@ -6,5 +6,5 @@ https://docs.google.com/spreadsheets/d/1wgwFprzH_c7YMcJk8IaM8-Y2ZpoHmey8CYVFxDjb
 **Sprint 1 & 2**
 ![image](https://github.com/egadb/Team341-soen341projectW2024/assets/134029911/55df9333-221b-4c80-a287-400168c87db0)
 **Sprint 2 & 3**
-![image](https://github.com/egadb/Team341-soen341projectW2024/assets/134029911/599c3e27-4312-4894-ae0f-d37b9ee413f6)
+![image](https://github.com/egadb/Team341-soen341projectW2024/assets/134029911/85f86a1a-3658-4878-ba2e-3b0b5abb3d8c)
 
